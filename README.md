@@ -1,5 +1,5 @@
 <p>
-  <img src="assets/hello.svg" alt="Hello, c’est Hippolyte. Juste un jeune qui se lance des défis. Co-founder Archi IA." width="100%" />
+  <img src="assets/hello-orange.svg" alt="Hello, c’est Hippolyte. Juste un jeune qui se lance des défis. Co-founder Archi IA." width="100%" />
 </p>
 
 <p>
