@@ -22,10 +22,10 @@ Je m’appelle Hippolyte. J’étudie l’architecture, je construis [Archi IA](
   <a href="https://github.com/hippovlt/bibliotheque-des-skills"><img src="assets/projects/skills.svg" width="100%" alt="Projet phare — Bibliothèque de skills : assistants IA classés par usage" /></a>
 </p>
 <p>
-  <a href="https://github.com/hippovlt/claude-setup"><img src="assets/projects/claude.svg" width="50%" alt="Claude Setup — configuration locale et guidée de Claude Code" /></a><a href="https://github.com/hippovlt/agence-b2b-open-source"><img src="assets/projects/agence.svg" width="50%" alt="Agence B2B — fonctionnement d’une agence Archi IA" /></a>
+  <a href="https://github.com/hippovlt/claude-setup"><img src="assets/projects/claude.svg" width="48.75%" alt="Claude Setup — configuration locale et guidée de Claude Code" /></a><img src="assets/projects/gutter.svg" width="2.5%" height="1" alt="" /><a href="https://github.com/hippovlt/agence-b2b-open-source"><img src="assets/projects/agence.svg" width="48.75%" alt="Agence B2B — fonctionnement d’une agence Archi IA" /></a>
 </p>
 <p>
-  <a href="https://github.com/hippovlt/bibliotheque-de-personnalite"><img src="assets/projects/personnalite.svg" width="50%" alt="Bibliothèque de personnalité — profils et ressources" /></a>
+  <a href="https://github.com/hippovlt/bibliotheque-de-personnalite"><img src="assets/projects/personnalite.svg" width="48.75%" alt="Bibliothèque de personnalité — profils et ressources" /></a>
 </p>
 
 <sub>* 496 fichiers SKILL.md au 25 décembre 2026, incluant doublons et imports partiels. Les conditions de diffusion sont précisées par dépôt ou pack.</sub>
