@@ -38,9 +38,9 @@ Je m’appelle Hippolyte. J’étudie l’architecture, je construis [Archi IA](
 ## Mon activité en mouvement
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hippovlt/hippovlt/main/assets/snake-dark.svg?v=1" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hippovlt/hippovlt/main/assets/snake-light.svg?v=1" />
-  <img src="https://raw.githubusercontent.com/hippovlt/hippovlt/main/assets/snake-light.svg?v=1" alt="Serpent orange parcourant mes contributions GitHub" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hippovlt/hippovlt/main/assets/contributions-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hippovlt/hippovlt/main/assets/contributions-light.svg" />
+  <img src="https://raw.githubusercontent.com/hippovlt/hippovlt/main/assets/contributions-light.svg" alt="Serpent orange parcourant mes contributions GitHub" width="100%" />
 </picture>
 
 <sub>Animation des contributions par [Platane/snk](https://github.com/Platane/snk), actualisée quotidiennement.</sub>
