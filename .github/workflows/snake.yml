@@ -1,0 +1,46 @@
+name: Générer le serpent de contributions
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 6 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/snake.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-snake
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout du dépôt de profil
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Générer le SVG officiel
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
+        with:
+          github_user_name: hippovlt
+          outputs: |
+            assets/snake-light.svg?palette=github-light&color_snake=#ff8430
+            assets/snake-dark.svg?palette=github-dark&color_snake=#ff8430
+      - name: Publier seulement les deux SVG
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s assets/snake-light.svg
+          test -s assets/snake-dark.svg
+          git add -- assets/snake-light.svg assets/snake-dark.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Actualiser le serpent de contributions"
+          git push origin HEAD:main
